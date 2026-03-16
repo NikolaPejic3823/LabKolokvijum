@@ -11,6 +11,6 @@ int main() {
     scanf("%d", &b);
 
     printf("Zbir brojeva je: %d\n", a * b);
-
+    printf("Odradjena promena lokalno);
     return 0;
 }
